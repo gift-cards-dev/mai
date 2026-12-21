@@ -1,0 +1,170 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #000;
+  color: #fff;
+  padding: 20px;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 30px 40px;
+  border-radius: 25px;
+  background: linear-gradient(90deg, #7a0000 0%, #1a0000 25%, #000 100%);
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #aaa;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: 400;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 12px;
+  padding-bottom: 4px;
+}
+
+nav a.active {
+  border-bottom: 2px solid #fff;
+}
+
+.sign-in {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.filters {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0 25px;
+}
+
+.filters-left {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.filters select {
+  background: transparent;
+  color: #fff;
+  border: none;
+  font-size: 13px;
+}
+
+.filters select option {
+  background: #222;
+}
+
+.search {
+  width: 250px;
+  padding: 6px 12px;
+  border-radius: 20px;
+  border: 1px solid #aaa;
+  background: transparent;
+  color: #fff;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 25px 20px;
+}
+
+.card {
+  text-align: center;
+}
+
+.card a {
+  color: inherit;
+  text-decoration: none;
+  display: block;
+}
+
+.poster {
+  position: relative;
+}
+
+.poster img {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  border-radius: 6px;
+  display: block;
+  transition: 0.3s;
+}
+
+.badge {
+  position: absolute;
+  top: 5px;
+  left: 5px;
+  background: #fff;
+  color: #000;
+  font-size: 9px;
+  font-weight: bold;
+  padding: 2px 5px;
+  border-radius: 3px;
+}
+
+.card h3 {
+  font-size: 12px;
+  font-weight: 500;
+  margin-top: 8px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.card p {
+  font-size: 10px;
+  color: #bbb;
+  margin-top: 2px;
+}
+
+.card:hover img {
+  transform: scale(1.05);
+}
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 30px;
+  font-size: 13px;
+}
+
+.pagination {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.pagination button {
+  background: transparent;
+  color: #fff;
+  border: 1px solid #aaa;
+  border-radius: 5px;
+  padding: 3px 12px;
+  cursor: pointer;
+}
+
+.pagination .current {
+  font-size: 20px;
+}
